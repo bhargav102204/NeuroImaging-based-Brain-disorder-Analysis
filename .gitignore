@@ -1,0 +1,71 @@
+# Neuroimaging workspace .gitignore
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+python-ai/venv_py313_backup/
+.pytest_cache/
+.mypy_cache/
+
+# Runtime logs and temporary outputs
+*.log
+logs/
+python-ai/server_out.log
+python-ai/server_err.log
+python-ai/temp/
+
+# Uploads and generated visualization assets
+backend/uploads/*
+!backend/uploads/.gitkeep
+python-ai/visualizations/
+!python-ai/visualizations/.gitkeep
+
+# Medical imaging generated/intermediate files
+*.npy
+*.nii
+*.nii.gz
+
+# Frontend/build artifacts
+frontend/build/
+coverage/
+.nyc_output/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+
+# OS artifacts
+Thumbs.db
+.DS_Store
+
+# ML models and large artifacts
+Alzheimer Model Path/
+Brain Tumor Model Path/
+PPMI Model Path/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.keras

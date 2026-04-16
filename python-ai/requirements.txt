@@ -1,0 +1,13 @@
+flask==3.0.0
+flask-cors==4.0.0
+torch
+torchvision
+numpy>=1.26.0,<2
+pydicom==2.4.3
+nibabel==5.1.0
+scipy
+tensorflow-cpu
+pillow
+lime
+opencv-python
+scikit-image
